@@ -1,0 +1,29 @@
+# API-Schlüssel – NIEMALS committen!
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Laufzeit-Artefakte
+offenes_leuchten.log
+web_server.log
+temp_chat.json
+
+# ChromaDB Gedächtnis-Datenbank (lokale Nutzerdaten)
+memory/ilija_db/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
