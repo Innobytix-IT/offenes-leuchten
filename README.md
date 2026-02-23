@@ -1,3 +1,6 @@
+> ⚠️ Diese Version ist archiviert. Die aktuelle Version v5.0 findest du hier:  
+> 👉 https://github.com/Innobytix-IT/ilija-AI-Agent
+
 # 🤖 Projekt Offenes Leuchten -- KI Agent Ilija
 
 Ein selbst-erweiterndes KI-Agent-System mit Langzeitgedächtnis.  
